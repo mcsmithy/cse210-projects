@@ -1,0 +1,4 @@
+0
+s|Go to bed|sleep|10|False
+e|go to sleep on time|sleep|20
+c|Get ready for bed|Brugh teeth|10|False|1000|7|0
