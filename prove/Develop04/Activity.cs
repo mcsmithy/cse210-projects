@@ -2,7 +2,7 @@ class Activity
 {
     protected string _activityName = "";
     protected string _activityDescription = "";
-    public int _duration = 0;
+    protected int _duration = 0;
     protected Timer _timer = new Timer();
 
     public Activity()
