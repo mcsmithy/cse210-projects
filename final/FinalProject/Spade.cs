@@ -3,6 +3,10 @@ class Spade : Card
     public Spade(int rank)
     {
         _rank = rank;
-        _suit = "♠";
+    }
+
+    protected override string GetSuit()
+    {
+        return "♠";
     }
 }

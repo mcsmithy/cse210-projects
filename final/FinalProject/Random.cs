@@ -1,22 +1,34 @@
-class Random
+public class Random
 {
-    public int RandomRange(int first, int last)
+    public static int RandomRange(int first, int last)
     {
-        return 0;
+        return System.Random.Shared.Next(first, last + 1);
     }
 
-    public int RandomLast(int last)
+    public static int RandomLast(int last)
     {
-        return 0;
+        return System.Random.Shared.Next(last) + 1;
     }
 
-    public int LuckyRange(int first, int last)
+    public static int LuckyRange(int first, int last)
     {
-        return 0;
+        int x = RandomRange(first, last);
+        int y = RandomRange(first, last);
+        if (x < y)
+        {
+            x = y;
+        }
+        return x;
     }
 
-    public int LuckyLast(int last)
+    public static int LuckyLast(int last)
     {
-        return 0;
+        int x = RandomLast(last);
+        int y = RandomLast(last);
+        if (x < y)
+        {
+            x = y;
+        }
+        return x;
     }
 }

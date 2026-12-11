@@ -3,6 +3,10 @@ class Diamond : Card
     public Diamond(int rank)
     {
         _rank = rank;
-        _suit = "♦";
+    }
+    
+    protected override string GetSuit()
+    {
+        return "♦";
     }
 }
